@@ -13,7 +13,13 @@
 #:$ git commit -m "코멘트" (커밋, 커밋시 코멘트를 반드시 넣어 줘야한다.)
 ==저장소 공유==
 #원격 저장소에 푸시(Push)하기
-#:$ git remote add <name> <url> (원격 저장소를 추가 name은 들록명, url은 원격 저장소URL)
-#:$ git push <repository> <refspec>... (저장소 push, repository는 경로 주소, refspec은 push할 브랜치)
+#*$ git remote add <name> <url> 
+#*:(원격 저장소를 추가 name은 들록명, url은 원격 저장소URL)
+#*$ git push <repository> <refspec>... 
+#*:(저장소 push, repository는 경로 주소, refspec은 push할 브랜치)
 #원격 저장소 복제(Clone)하기
+#*$ git clone <repository> <directory> 
+#*:(저장소 복제 repository는 원격저장소 URL, directory는 복제대상의 폴더명)
 #원격 저장소 풀(Pull)해오기
+#*$ git pull <repository> <refspec>...
+#*:(저장소 이름이 생략되어 있다면 origin의 이름으로 등록되어 있는 저장소 밑에 pull을 수행)
